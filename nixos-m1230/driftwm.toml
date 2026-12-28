@@ -1,0 +1,34 @@
+[input.keyboard]
+layout = "us,ru"
+options = "grp:win_space_toggle"
+
+[input.trackpad]
+tap_to_click = true
+natural_scroll = true
+accel_profile = "adaptive"
+accel_speed = 0.15
+disable_while_typing = true
+
+[input.touch]
+map_to_output = "eDP-1"
+
+[gestures.anywhere]
+"3-finger-swipe" = "pan-viewport"
+"3-finger-pinch" = "zoom"
+"4-finger-swipe" = "focus-nearest"
+
+[touch.anywhere]
+"3-finger-swipe" = "pan-viewport"
+"3-finger-pinch" = "zoom"
+"4-finger-pinch-in" = "zoom-to-fit"
+
+[keybindings]
+"mod+return" = "exec kgx"
+"mod+e" = "exec dolphin"
+"mod+d" = "exec fuzzel"
+"XF86AudioMicMute" = "spawn-locked wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"
+
+[[outputs]]
+name = "eDP-1"
+mode = "3120x2080@120"
+scale = 1.75
